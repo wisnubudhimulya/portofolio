@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Toko Online</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Toko Online</h2>
+    <ul>
+      <li><a href="#" onclick="showSection('beranda')"><i class="fas fa-home"></i>Beranda</a></li>
+      <li><a href="#" onclick="showSection('all-produk')"><i class="fas fa-box"></i>All Produk</a></li>
+      <li><a href="#" onclick="showSection('event')"><i class="fas fa-calendar"></i>Event</a></li>
+      <li><a href="#" onclick="showSection('about')"><i class="fas fa-users"></i>About</a></li>
+      <li><a href="#" onclick="showSection('services')"><i class="fas fa-cogs"></i>Services</a></li>
+      <li><a href="#" onclick="showSection('contact')"><i class="fas fa-envelope"></i>Contact</a></li>
+    </ul>
+  </div>
+
+  <div class="main-content">
+    
+    <section id="beranda" class="content active">
+      <h1>Selamat Datang di Toko Online</h1>
+      <img src="banner warung.jpg" alt="Banner" class="banner">
+      <p>Selamat datang di website kami. Temukan berbagai produk menarik dengan makanan yang dapat membuat kalian ngilerrr.</p>
+    </section>
+
+    <section id="all-produk" class="content">
+      <h1>Semua Produk</h1>
+      <div class="produk-grid">
+        <div class="produk-card">
+          <img src="dadar gulung.jpg" alt="Produk 1">
+          <h3>Produk 1</h3>
+          <p>Rp 100.000</p>
+          <button>Beli</button>
+        </div>
+        <div class="produk-card">
+          <img src="getuk.webp" alt="Produk 2">
+          <h3>Produk 2</h3>
+          <p>Rp 150.000</p>
+          <button>Beli</button>
+        </div>
+        <div class="produk-card">
+          <img src="lemper.jpg" alt="Produk 3">
+          <h3>Produk 3</h3>
+          <p>Rp 200.000</p>
+          <button>Beli</button>
+        </div>
+        <div class="produk-card">
+          <img src="nagasari.jpg" alt="Produk 4">
+          <h3>Produk 4</h3>
+          <p>Rp 250.000</p>
+          <button>Beli</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="event" class="content">
+      <h1>Event & Promo</h1>
+      <div class="event-card">
+        <h3>Promo Merdeka</h3>
+        <p>Diskon 60% untuk semua produk!</p>
+      </div>
+      <div class="event-card">
+        <h3>Beli 500 jajanan bonus 1 motor </h3>
+        <p>Jangan sampai ketinggalan promo dan event yang diadakan.</p>
+      </div>
+    </section>
+
+    <section id="about" class="content">
+      <h1>Tentang Kami</h1>
+      <p>Website ini dibuat hanya untuk lelucon dan jika memang ingin membeli jajan yang tersedia maka contact saja dan katakan "SAYA INGIN BELIIII".</p>
+      <img src="Logo penjualan saya.jpg" alt="Logo Tim" class="about-img">
+    </section>
+
+    <section id="services" class="content">
+      <h1>Layanan Kami</h1>
+      <div class="service-grid">
+        <div class="service-card">
+          <i class="fas fa-laptop-code"></i>
+          <h3>Pengiriman Jajan</h3>
+          <p>Kami membantu Anda untuk mengirimkan jajanan anda.</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-paint-brush"></i>
+          <h3>Cafeteria Service</h3>
+          <p>Pengunjung memesan dan membayar langsung di konter atau kasir, lalu mengambil makanan yang sudah jadi sendiri. .</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-gamepad"></i>
+          <h3>Take Away</h3>
+          <p> Pelanggan membeli makanan yang sudah siap atau disiapkan untuk kemudian dibawa pulang dan dinikmati di tempat lain. .</p>
+        </div>
+        <div class="service-card">
+          <i class="fas fa-headset"></i>
+          <h3>Delivery Service</h3>
+          <p>akanan diantar langsung ke lokasi pelanggan di luar area warung.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="content">
+      <h1>Kontak Kami</h1>
+      <form>
+        <input type="text" placeholder="Nama" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Pesan"></textarea>
+        <button type="submit">Kirim</button>
+      </form>
+      <div class="contact-info">
+        <p>Alamat: SMK Muhammadiyah 1 Yogyakarta</p>
+        <p>Telepon/WA: 0896-7276-0904</p>
+        <p>Email: wisnubudhimulya@gmail.com</p>
+        <p>Whatsapp: <a href="https://www.whatsapp.com" class="tombol-link" target="_blank" >Whatsapp</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/" class="tombol-link" target="_blank" >Instagram</a></p>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.content').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
